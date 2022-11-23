@@ -1,2 +1,2 @@
-Welcome to the SistemaJudoca wiki!
+Essa aplicação tem por objetivo um sistema que automatiza o controle de filiados da Federação Piauiense de Judô (FPIJ), tendo como principais funcionalidades: cadastro de alunos, professores e entidades.
 image:https://img.shields.io/github/workflow/status/paulovna/SistemaJudoca/maven[GitHub Workflow Status]
