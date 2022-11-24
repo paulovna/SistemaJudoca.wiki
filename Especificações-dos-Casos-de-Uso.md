@@ -272,7 +272,3 @@
 
 # UC015 - Emitir relatório
 
-
-***
-
-# UC016 - Gerar Dados Aniversariantes
