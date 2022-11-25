@@ -272,3 +272,16 @@
 
 # UC015 - Emitir relatório
 
+| | Caso de Uso |
+| --- | --- |
+| Identificador | UC015 |
+| Descrição | Gera relatórios no sistema |
+| Ator(es) | Primário: Secretário. <br/> Secundário: Aluno, Professor. |
+| Prioridade | Baixa |
+| Risco | Baixo |
+| Pré-condições / Suposições | 1. A máquina do secretário está operável. <br/> 2. O secretário entrou no sistema com seu login e está na tela principal. |
+| Trigger | É solicitado ao secretário algum relatório no sistema. |
+| Fluxo de Eventos | 1. Alguma pessoa autorizada solicita ao secretário a impressão de um relatório; <br/> 2. O Secretário seleciona a opção “Emitir Relatório” no sistema; <br/> 3. O Sistema exibe a tela de emissão de relatórios, mostrando todas as opções de impressão; <br/> 4. Se o relatório a ser impresso é uma lista de alunos; <br> &nbsp; 4.1 O Secretário seleciona a opção “Relatório Alunos”; <br> 5. Se o relatório a ser impresso é uma lista de professores <br> &nbsp; 5.1 O Secretário seleciona a opção “Relatório Professores”; <br> 6. Se o relatório a ser impresso é uma lista de entidades <br> &nbsp; 6.1 O Secretário seleciona a opção “Relatório Entidades”; <br> 7. Se o relatório a ser impresso é uma lista de aniversariantes <br> &nbsp; 7.1 O Secretário seleciona a opção “Relatório Aniversariantes”; <br> 8. O secretário confirma a impressão |
+| Fluxo Alternativo | <u>8.a O secretário cancela a operação </u> <br> 8.a.1 O sistema informa que a operação foi cancelada <br> 8.a.1 Volta ao passo 2. |
+| Pós-condições | 1. O Sistema imprime o relatório escolhido |
+| Requisitos não-funcionais relacionados | Usabilidade <br> Confiabilidade <br> Performance <br> Integridade |
