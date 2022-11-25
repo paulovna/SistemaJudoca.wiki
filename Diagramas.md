@@ -4,3 +4,5 @@
 
 
 # Modelo de Domínio
+
+![image](https://user-images.githubusercontent.com/48844732/203881175-9ac475fa-ad41-431f-9da8-7592eaa6c12e.png)
