@@ -7,3 +7,13 @@ Foi realizada uma inspeção em em todas as classes e os problemas encontrados f
 Os testes de unidade serão feitos em todas as classes do pacote [model.beans](https://github.com/paulovna/SistemaJudoca/tree/main/src/main/java/org/fpij/jitakyoei/model/beans) e na classe [CorFaixa](https://github.com/paulovna/SistemaJudoca/blob/main/src/main/java/org/fpij/jitakyoei/util/CorFaixa.java) do pacote [util](https://github.com/paulovna/SistemaJudoca/tree/main/src/main/java/org/fpij/jitakyoei/util)
 Os testes serão realizados através da API Junit.
 As classes de testes serão criadas através de uma nova _branch_ e serão aramazenadas
+
+# Testes de Casos de Uso
+
+Tabela Cenário | Tabela Decisão
+
+UC001 - Adicionar Aluno
+
+![image](https://user-images.githubusercontent.com/48844732/203876991-b60c9156-688d-42ec-91f0-30dd7520c992.png)
+
+
