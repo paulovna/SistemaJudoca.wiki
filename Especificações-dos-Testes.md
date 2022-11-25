@@ -16,4 +16,9 @@ UC001 - Adicionar Aluno
 
 ![image](https://user-images.githubusercontent.com/48844732/203876991-b60c9156-688d-42ec-91f0-30dd7520c992.png)
 
+UC002 - Buscar Aluno
+
+![image](https://user-images.githubusercontent.com/48844732/203877447-47733d4c-90c4-41c4-8f56-fc1e6bb57b22.png)
+
+
 
